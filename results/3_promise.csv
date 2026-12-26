@@ -1,0 +1,101 @@
+seed,detector,words,writer,n,flagged,fpr
+0,style,75,Same sources,756,5,0.006613756613756613
+0,style,75,BAWE (UK university),1440,9,0.00625
+0,style,75,ETS (English exam),993,2,0.002014098690835851
+0,style,75,Lang-8 (learners),525,0,0.0
+0,style,75,PELIC (learners),388,0,0.0
+0,style,75,TOEFL-91 (learners),89,1,0.011235955056179775
+0,style,300,Same sources,608,4,0.006578947368421052
+0,style,300,BAWE (UK university),1402,6,0.0042796005706134095
+0,style,300,ETS (English exam),638,0,0.0
+0,style,300,PELIC (learners),66,0,0.0
+0,char n-gram,75,Same sources,756,5,0.006613756613756613
+0,char n-gram,75,BAWE (UK university),1440,14,0.009722222222222222
+0,char n-gram,75,ETS (English exam),993,0,0.0
+0,char n-gram,75,Lang-8 (learners),525,0,0.0
+0,char n-gram,75,PELIC (learners),388,0,0.0
+0,char n-gram,75,TOEFL-91 (learners),89,0,0.0
+0,char n-gram,300,Same sources,608,8,0.013157894736842105
+0,char n-gram,300,BAWE (UK university),1402,44,0.03138373751783167
+0,char n-gram,300,ETS (English exam),638,0,0.0
+0,char n-gram,300,PELIC (learners),66,0,0.0
+1,style,75,Same sources,753,1,0.0013280212483399733
+1,style,75,BAWE (UK university),1440,10,0.006944444444444444
+1,style,75,ETS (English exam),993,0,0.0
+1,style,75,Lang-8 (learners),525,0,0.0
+1,style,75,PELIC (learners),388,0,0.0
+1,style,75,TOEFL-91 (learners),89,0,0.0
+1,style,300,Same sources,618,6,0.009708737864077669
+1,style,300,BAWE (UK university),1402,8,0.005706134094151213
+1,style,300,ETS (English exam),638,0,0.0
+1,style,300,PELIC (learners),66,0,0.0
+1,char n-gram,75,Same sources,753,8,0.010624169986719787
+1,char n-gram,75,BAWE (UK university),1440,11,0.007638888888888889
+1,char n-gram,75,ETS (English exam),993,1,0.0010070493454179255
+1,char n-gram,75,Lang-8 (learners),525,0,0.0
+1,char n-gram,75,PELIC (learners),388,0,0.0
+1,char n-gram,75,TOEFL-91 (learners),89,0,0.0
+1,char n-gram,300,Same sources,618,8,0.012944983818770227
+1,char n-gram,300,BAWE (UK university),1402,35,0.024964336661911554
+1,char n-gram,300,ETS (English exam),638,0,0.0
+1,char n-gram,300,PELIC (learners),66,0,0.0
+2,style,75,Same sources,758,12,0.0158311345646438
+2,style,75,BAWE (UK university),1440,8,0.005555555555555556
+2,style,75,ETS (English exam),993,0,0.0
+2,style,75,Lang-8 (learners),525,0,0.0
+2,style,75,PELIC (learners),388,0,0.0
+2,style,75,TOEFL-91 (learners),89,1,0.011235955056179775
+2,style,300,Same sources,618,5,0.008090614886731391
+2,style,300,BAWE (UK university),1402,4,0.0028530670470756064
+2,style,300,ETS (English exam),638,0,0.0
+2,style,300,PELIC (learners),66,0,0.0
+2,char n-gram,75,Same sources,758,10,0.013192612137203167
+2,char n-gram,75,BAWE (UK university),1440,15,0.010416666666666666
+2,char n-gram,75,ETS (English exam),993,0,0.0
+2,char n-gram,75,Lang-8 (learners),525,0,0.0
+2,char n-gram,75,PELIC (learners),388,0,0.0
+2,char n-gram,75,TOEFL-91 (learners),89,0,0.0
+2,char n-gram,300,Same sources,618,7,0.011326860841423949
+2,char n-gram,300,BAWE (UK university),1402,46,0.03281027104136947
+2,char n-gram,300,ETS (English exam),638,0,0.0
+2,char n-gram,300,PELIC (learners),66,0,0.0
+3,style,75,Same sources,758,16,0.021108179419525065
+3,style,75,BAWE (UK university),1440,20,0.013888888888888888
+3,style,75,ETS (English exam),993,1,0.0010070493454179255
+3,style,75,Lang-8 (learners),525,0,0.0
+3,style,75,PELIC (learners),388,0,0.0
+3,style,75,TOEFL-91 (learners),89,1,0.011235955056179775
+3,style,300,Same sources,622,9,0.014469453376205787
+3,style,300,BAWE (UK university),1402,16,0.011412268188302425
+3,style,300,ETS (English exam),638,1,0.001567398119122257
+3,style,300,PELIC (learners),66,0,0.0
+3,char n-gram,75,Same sources,758,9,0.011873350923482849
+3,char n-gram,75,BAWE (UK university),1440,17,0.011805555555555555
+3,char n-gram,75,ETS (English exam),993,0,0.0
+3,char n-gram,75,Lang-8 (learners),525,0,0.0
+3,char n-gram,75,PELIC (learners),388,0,0.0
+3,char n-gram,75,TOEFL-91 (learners),89,0,0.0
+3,char n-gram,300,Same sources,622,4,0.006430868167202572
+3,char n-gram,300,BAWE (UK university),1402,27,0.01925820256776034
+3,char n-gram,300,ETS (English exam),638,0,0.0
+3,char n-gram,300,PELIC (learners),66,0,0.0
+4,style,75,Same sources,757,20,0.026420079260237782
+4,style,75,BAWE (UK university),1440,28,0.019444444444444445
+4,style,75,ETS (English exam),993,1,0.0010070493454179255
+4,style,75,Lang-8 (learners),525,0,0.0
+4,style,75,PELIC (learners),388,1,0.002577319587628866
+4,style,75,TOEFL-91 (learners),89,1,0.011235955056179775
+4,style,300,Same sources,620,14,0.02258064516129032
+4,style,300,BAWE (UK university),1402,13,0.009272467902995721
+4,style,300,ETS (English exam),638,1,0.001567398119122257
+4,style,300,PELIC (learners),66,0,0.0
+4,char n-gram,75,Same sources,757,9,0.011889035667107
+4,char n-gram,75,BAWE (UK university),1440,22,0.015277777777777777
+4,char n-gram,75,ETS (English exam),993,1,0.0010070493454179255
+4,char n-gram,75,Lang-8 (learners),525,0,0.0
+4,char n-gram,75,PELIC (learners),388,0,0.0
+4,char n-gram,75,TOEFL-91 (learners),89,0,0.0
+4,char n-gram,300,Same sources,620,5,0.008064516129032258
+4,char n-gram,300,BAWE (UK university),1402,23,0.016405135520684736
+4,char n-gram,300,ETS (English exam),638,0,0.0
+4,char n-gram,300,PELIC (learners),66,0,0.0
